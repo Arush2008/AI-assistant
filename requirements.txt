@@ -1,0 +1,14 @@
+speechrecognition
+pyaudio
+openai
+pyttsx3
+pyautogui
+pillow
+psutil
+requests
+pyobjc-framework-Quartz
+pyobjc-framework-Cocoa
+pyobjc-core
+pyobjc
+python-dotenv
+vosk
